@@ -1,0 +1,60 @@
+{
+  "users": [
+    {
+      "id": "1764257978135",
+      "email": "ekodev@dev.cm",
+      "password": "$2b$10$uqefb8JdXABSWVTCO5l9Yedi/VumrVceIee44.tmP..WtDnTWC0je"
+    },
+    {
+      "id": "1764259487020",
+      "email": "carmel@dev.cm",
+      "password": "$2b$10$cdGPfr42iAycF9I8Xrj3d.iDJBjulk.XD5dq.mSo42/PuaLngEPZ."
+    }
+  ],
+  "requests": {
+    "1764257978135-wbsfjil892c": [
+      {
+        "id": "1764259357465",
+        "timestamp": "2025-11-27T16:02:37.465Z",
+        "method": "POST",
+        "type": "REST",
+        "headers": {
+          "accept": "*/*",
+          "accept-encoding": "gzip, deflate, br, zstd",
+          "accept-language": "en-US,en;q=0.7",
+          "connection": "keep-alive",
+          "content-length": "100",
+          "content-type": "application/json",
+          "cookie": "locale=en; token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIxNzY0MjU3OTc4MTM1IiwiZW1haWwiOiJla29kZXZAZGV2LmNtIiwiaWF0IjoxNzY0MjU5MTg1LCJleHAiOjE3NjQyNjI3ODV9.yGhoiMHQC54O66hzOQWBteIQcIX7VWiM3W1-dtwsDa8; __next_hmr_refresh_hash__=226",
+          "host": "localhost:3000",
+          "origin": "http://localhost:3000",
+          "referer": "http://localhost:3000/",
+          "sec-ch-ua": "\"Chromium\";v=\"142\", \"Brave\";v=\"142\", \"Not_A Brand\";v=\"99\"",
+          "sec-ch-ua-mobile": "?0",
+          "sec-ch-ua-platform": "\"Linux\"",
+          "sec-fetch-dest": "empty",
+          "sec-fetch-mode": "cors",
+          "sec-fetch-site": "same-origin",
+          "sec-gpc": "1",
+          "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+          "x-forwarded-for": "::1",
+          "x-forwarded-host": "localhost:3000",
+          "x-forwarded-port": "3000",
+          "x-forwarded-proto": "http",
+          "x-test-header": "TestValue"
+        },
+        "body": {
+          "event": "test.webhook",
+          "data": {
+            "message": "Hello from client-side test!",
+            "timestamp": 1764259357443
+          }
+        },
+        "query": {},
+        "ip": "::1",
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+        "contentType": "application/json"
+      }
+    ]
+  }
+}
